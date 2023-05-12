@@ -8,7 +8,7 @@
 SevSeg sevseg;
 
 uint16_t duration = 0;
-uint32_t interval = 0;
+uint32_t interval = 0;//间隔
 
 float distance = 0;
 
@@ -27,8 +27,7 @@ void setup()
   pinMode(TRIG_PIN, OUTPUT);
   pinMode(ECHO_PIN, INPUT);
 
-  sevseg.begin(displayType, numDigits, digitPins, segmentPins, resistorsOnSegments,
-               updateWithDelays, leadingZeros, disableDecPoint);
+  sevseg.begin(displayType, numDigits, digitPins, segmentPins, resistorsOnSegments, updateWithDelays, leadingZeros, disableDecPoint);
   sevseg.setBrightness(90);
 }
 
