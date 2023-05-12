@@ -18,7 +18,7 @@ void setup()
   uint8_t numDigits = 4;
   uint8_t digitPins[] = {2, 3, 4, 5};
   uint8_t segmentPins[] = {6, 7, 8, 9, 10, 11, 12, 13};
-  uint8_t displayType = COMMON_ANODE; // (Common Anode or Common Cathode)
+  uint8_t displayType = COMMON_ANODE; 
 
   bool resistorsOnSegments = false;
   bool updateWithDelays = false;
@@ -27,7 +27,7 @@ void setup()
 
   pinMode(TRIG_PIN, OUTPUT);
   pinMode(ECHO_PIN, INPUT);
-  pinMode(RED_PIN, OUTPUT); // 设置红灯引脚为输出模式 
+  pinMode(RED_PIN, OUTPUT); 
   
   sevseg.begin(displayType, numDigits, digitPins, segmentPins, resistorsOnSegments,
                updateWithDelays, leadingZeros, disableDecPoint);
@@ -52,7 +52,6 @@ void loop()
     distance = (duration / 2) / 34;
 
     sevseg.setNumber(distance);
-    // 如果距离小于10，红灯闪烁
     if (distance < 10) {
       digitalWrite(RED_PIN, HIGH);
       delay(100);
