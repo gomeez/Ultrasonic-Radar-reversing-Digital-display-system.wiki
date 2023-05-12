@@ -8,7 +8,7 @@
 SevSeg sevseg;
 
 uint16_t duration = 0;
-uint32_t interval = 0;//间隔
+uint32_t interval = 0;
 
 float distance = 0;
 
